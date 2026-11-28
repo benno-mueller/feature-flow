@@ -16,7 +16,7 @@ Use `superpowers:writing-plans` and save the plan to `docs/features/F<nn>-plan.m
 
 Use `superpowers:subagent-driven-development` (or `superpowers:executing-plans`) with `superpowers:test-driven-development`. Status `in-build`.
 
-- **Red first, recorded.** For every AC there is at least one test whose failure before implementation is recorded in the plan under its task, e.g. `Red: <test name> – <short failing output>` or the commit hash containing the red test. Without that line the AC counts as untested.
+- **Red first, recorded.** For every AC there is at least one test whose failure before implementation is recorded in the plan under its task as `Red F<nn>-AC<nn>: <test name> – <short failing output or commit hash>`. The audit script looks for exactly this form. Without that line the AC counts as untested.
 - **Spec frozen.** Do not change the spec during the build. If it does not fit reality, stop and present the user a concrete change question: AC ID, current wording, proposed wording, reason. Continue only after the answer; then update spec, plan and, if needed, architecture.
 - **Safe halt points** follow the project's workflow from `CLAUDE.md` (e.g. one PR per task or task group with a green required check). Never leave a task half-done between halt points.
 - **Check the check.** At each halt point verify in the check output that tests actually ran (count > 0) and that the production build is part of the check. If not, report it to the user as a gap; do not change CI on your own.

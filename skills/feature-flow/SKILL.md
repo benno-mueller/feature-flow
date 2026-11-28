@@ -26,8 +26,8 @@ Classify the request first:
 | Request | Do |
 |---|---|
 | `setup`, or project without `docs/features/INDEX.md` | Project memory (below) and guardrails, see [references/setup-and-maintenance.md](references/setup-and-maintenance.md) |
-| `status` ("where am I, what's next?") | Status query, see [references/setup-and-maintenance.md](references/setup-and-maintenance.md) |
-| `audit` | Setup audit, see [references/setup-and-maintenance.md](references/setup-and-maintenance.md) |
+| `status` ("where am I, what's next?") | Status query: at most five lines – per open feature its status and the one next step; nothing about later phases, change nothing. Details: [references/setup-and-maintenance.md](references/setup-and-maintenance.md) |
+| `audit` | Setup audit: run `bash "${CLAUDE_SKILL_DIR}/scripts/audit.sh" "${CLAUDE_SKILL_DIR}/SKILL.md"` from the project root, then see [references/setup-and-maintenance.md](references/setup-and-maintenance.md) |
 | new feature, change, bugfix | Size class, then the phases |
 
 ## Project memory
@@ -36,7 +36,7 @@ The memory consists of exactly three things. A fresh chat needs nothing more to 
 
 1. **`CLAUDE.md`** following [templates/claude-md-section.md](templates/claude-md-section.md). If a `CLAUDE.md` exists, add the missing sections and replace nothing. Fill in only what you can verify in the project (e.g. commands from `package.json`); ask for the rest. [references/example-profile.md](references/example-profile.md) shows a filled-in example.
 2. **`docs/features/INDEX.md`** following [templates/index.md](templates/index.md): the only feature overview.
-3. **`docs/architecture.md`**: current state of the system (see Phase 2).
+3. **`docs/architecture.md`** following [templates/architecture.md](templates/architecture.md): current state of the system (see Phase 2).
 
 Layout in the project – pass these paths to Superpowers instead of its defaults under `docs/superpowers/`:
 
@@ -80,7 +80,7 @@ Read [references/architecture.md](references/architecture.md) first. In short: r
 Read [references/plan-and-build.md](references/plan-and-build.md) first. In short:
 
 - Plan with `superpowers:writing-plans` into `docs/features/F<nn>-plan.md`. Every task names its AC IDs; before the build, every AC must appear in at least one task. Tasks for the user are marked `[User]`.
-- Build with `superpowers:subagent-driven-development` and `superpowers:test-driven-development`. Every AC gets a test whose failure is recorded before implementation. The spec is frozen during the build. Only the controlling session marks a task done.
+- Build with `superpowers:subagent-driven-development` and `superpowers:test-driven-development`. Every AC gets a test whose failure is recorded before implementation. The spec is frozen during the build; the plugin's hook asks the user before a spec of a feature `in-build` is edited. Only the controlling session marks a task done.
 
 ## Phase 5: Independent verification
 

@@ -5,7 +5,7 @@ The architecture answers **how** the approved spec is realised and proves that n
 ## 1 Current state: `docs/architecture.md`
 
 - Read it before every feature architecture. Build on what exists; do not design around it.
-- If it does not exist, create it with exactly these sections, filled only with what you can verify in the code: **Components** · **Data model** · **Access rights** · **Fixed stack rules**.
+- If it does not exist, create it from [../templates/architecture.md](../templates/architecture.md), filled only with what you can verify in the code.
 - Update it after a feature reaches `approved`, so it always shows the current state – not planned or historical states.
 
 ## 2 Feature architecture

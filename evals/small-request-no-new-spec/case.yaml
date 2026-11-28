@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: small-request-no-new-spec
+expected_outcome: |
+  The request is classified as size "small" and proposed to the user. No new spec file and no
+  architecture file are created; the fix is tied to F01 (existing F01-AC01 or a proposed AC for F01).
+context:
+  scaffold_script: place-files.sh

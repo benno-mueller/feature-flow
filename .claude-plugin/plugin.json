@@ -1,6 +1,10 @@
 {
   "name": "feature-flow",
+  "version": "0.1.0",
   "description": "Feature workflow Specification → Architecture → Plan → Build → Independent verification, with user approvals, traceable acceptance criteria and an overengineering brake. Extends Superpowers.",
+  "author": { "name": "Benno Müller" },
+  "repository": "https://github.com/benno-mueller/feature-flow",
   "license": "MIT",
+  "icon": "./assets/icon.png",
   "keywords": ["specification", "acceptance-criteria", "verification", "superpowers"]
 }

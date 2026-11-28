@@ -19,24 +19,34 @@ Claude Code with the Superpowers plugin installed:
 /plugin install feature-flow@feature-flow
 ```
 
-Updates: `/plugin marketplace update feature-flow`.
+Updates: `/plugin marketplace update feature-flow`, then `/plugin update feature-flow@feature-flow`. Every release raises `version` in `.claude-plugin/plugin.json`; commits without a version change do not reach installed copies.
 
 ## Usage
 
-The skill starts on its own when you ask for a feature, a change or a bugfix in a project. To call it explicitly, use `/feature-flow` (or `/feature-flow:feature-flow` if another command has the same name):
+The skill starts on its own when you ask for a feature, a change or a bugfix in a project. You can also call it explicitly:
 
 | Command | Effect |
 |---|---|
-| `/feature-flow setup` | Adds the `CLAUDE.md` section and `docs/features/INDEX.md`, checks the project's guardrails |
-| `/feature-flow <request>` | Classifies the request by size and starts the workflow |
-| `/feature-flow status` | Where am I, what is the next step? |
-| `/feature-flow audit` | Lists gaps in the setup (no automatic fixes) |
+| `/feature-flow:setup` | Adds the `CLAUDE.md` section and `docs/features/INDEX.md`, checks the project's guardrails |
+| `/feature-flow <request>` | Classifies the request by size and starts the workflow (`/feature-flow:feature-flow` if the short name is taken) |
+| `/feature-flow:status` | Where am I, what is the next step? |
+| `/feature-flow:audit` | Lists gaps in the setup (no automatic fixes) |
 
 The agent talks to you in your language. Project documents are written in the language set in the project's `CLAUDE.md`. All documents live in the project under `docs/` and belong to the project; a plugin update never overwrites them.
 
 ## The five phases
 
 In the **specification**, the agent interviews you one question at a time and writes down verifiable acceptance criteria; nothing continues without your approval. The **architecture** maps every criterion to a component and lists what only you can do. The **plan** breaks the work into tasks that reference the criteria and checks that none is missing. In the **build**, every criterion first gets a failing test, then the code, with safe halt points and a frozen spec. The **independent verification** is done by a subagent without build context against the running application; a feature counts as approved only after you have confirmed the report. How much documentation is produced depends on the size class (small, medium, large).
+
+## What the plugin contains
+
+| Part | Purpose |
+|---|---|
+| `skills/feature-flow/` | The workflow skill with references, templates and the audit script ([details](skills/feature-flow/README.md)) |
+| `skills/setup`, `status`, `audit` | Short commands that call the workflow skill |
+| `agents/verifier.md` | Independent, read-only verifier subagent |
+| `hooks/` | Asks you before a spec is edited while its feature is `in-build` (spec freeze) |
+| `evals/` | Test cases; run with `claude plugin eval . --scaffold --allow-tools Write,Edit` |
 
 ## Requirements traceability
 
