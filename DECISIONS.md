@@ -11,6 +11,7 @@ Paths below are relative to `skills/feature-flow/` unless they start at the repo
 | G-03 | Plugin, skill, templates and documentation in English. Overrides NF-04 for these files (see interpretations). |
 | G-04 | Additionally build what was first left out: icon, evals, audit script, spec-freeze hook, short commands, template for `docs/architecture.md`, skill README. |
 | G-05 | Release 0.1.0: `version` is set in `plugin.json`, so updates reach users only with a version change. |
+| G-06 | The plugin is versioned with Semantic Versioning 2.0.0; tags `v<version>`. |
 
 ## Open decisions
 
@@ -95,3 +96,4 @@ Paths below are relative to `skills/feature-flow/` unless they start at the repo
 | G-01, G-02, G-03 | all files |
 | G-04 | `assets/icon.png`, `evals/`, `.gitignore` (eval results), `scripts/audit.sh`, `hooks/`, `skills/setup`, `skills/status`, `skills/audit`, `templates/architecture.md`, `skills/feature-flow/README.md` |
 | G-05 | `.claude-plugin/plugin.json` `version`; `README.md` Installation |
+| G-06 | `README.md` Versioning |

@@ -48,6 +48,16 @@ In the **specification**, the agent interviews you one question at a time and wr
 | `hooks/` | Asks you before a spec is edited while its feature is `in-build` (spec freeze) |
 | `evals/` | Test cases; run with `claude plugin eval . --scaffold --allow-tools Write,Edit` |
 
+## Versioning
+
+feature-flow follows [Semantic Versioning 2.0.0](https://semver.org/). The version lives in `.claude-plugin/plugin.json`; each release gets a Git tag `v<version>`.
+
+- **MAJOR**: changes that break existing project documents or habits, e.g. renamed status values, file paths or ID formats, removed commands.
+- **MINOR**: new, backward-compatible capabilities, e.g. a new command, reference or template section.
+- **PATCH**: backward-compatible fixes, e.g. clearer wording, bug fixes in the audit script or hook.
+
+While the version is `0.y.z`, the workflow is still settling and anything may change; `1.0.0` marks the first stable workflow.
+
 ## Requirements traceability
 
 The IDs in [DECISIONS.md](DECISIONS.md) (`ANF-…`, `NF-…`, `B-…`) refer to the unpublished requirements document `ANFORDERUNGEN.md`.
