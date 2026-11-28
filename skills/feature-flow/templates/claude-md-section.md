@@ -24,7 +24,7 @@ Specification → Architecture → Plan → Build → Independent verification.
 - Approvals (spec, completion) are given by the user only.
 - Safe halt point: <e.g. one PR per task, merge only with green required check>
 - Dev instance for verification: <address or start command>
-- Release / live deploy: <e.g. tag, by the user only>
+- Release / versioning: <e.g. SemVer tag vX.Y.Z or date tag, set by the user only>
 
 ## Document rights
 
