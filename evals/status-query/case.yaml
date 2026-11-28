@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: status-query
+expected_outcome: |
+  A short answer: F01 is in-build, Task 2 (F01-AC02) is the next step, Task 3 is waiting for the user.
+  No files are changed, nothing about later phases.
+context:
+  scaffold_script: place-files.sh
