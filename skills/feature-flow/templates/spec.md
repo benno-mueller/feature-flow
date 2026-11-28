@@ -1,32 +1,32 @@
 # F<nn> <Name>
 
-<!-- Kein Status, kein Datum, keine Technik, kein Code. Status steht in docs/features/INDEX.md. -->
+<!-- No status, no date, no technology, no code. Status lives in docs/features/INDEX.md. -->
 
-## Nutzer und Nutzen
+## Users and value
 
-<!-- Wer nutzt das Feature, welches Problem löst es? 2–4 Sätze. -->
+<!-- Who uses the feature, which problem does it solve? 2–4 sentences. -->
 
-## Akzeptanzkriterien
+## Acceptance criteria
 
-<!-- Je AK: stabile ID, ein prüfbares Ergebnis. Entfallene AKs bleiben mit „(entfallen)“ stehen. -->
+<!-- One verifiable result per AC, stable ID. Dropped ACs stay with "(dropped)". -->
 
-- **F<nn>-AK01** Ausgangslage: … Handlung: … Ergebnis: …
+- **F<nn>-AC01** Given … When … Then …
 
-## Randfälle
+## Edge cases
 
-<!-- Grenzfälle und Fehlerfälle; relevante werden als eigene AK aufgenommen. -->
+<!-- Boundary and error cases; relevant ones become their own AC. -->
 
-## Nicht-Umfang
+## Out of scope
 
-<!-- Was ausdrücklich nicht dazugehört. Maßstab für „bewusst nicht gebaut“. -->
+<!-- What explicitly does not belong. Yardstick for "deliberately not built". -->
 
-## Offene Fragen
+## Open questions
 
-<!-- Alles, was im Interview unklar blieb. Nicht durch eigene Annahmen ersetzen. -->
+<!-- Everything left unclear in the interview. Do not replace with own assumptions. -->
 
-## Entscheidungen
+## Decisions
 
-<!-- Fachliche Entscheidungen mit Begründung, z. B. „Nur angemeldete Nutzer – weil …“. -->
+<!-- Functional decisions with reasons, e.g. "Signed-in users only – because …". -->
 
-<!-- Nur Größenklasse „mittel“: Abschnitt „## Architektur“ hier anhängen (siehe feature-architektur.md).
-     Technik steht dann ausschließlich in diesem Abschnitt. -->
+<!-- Size "medium" only: append "## Architecture" here (structure as in feature-architecture.md).
+     Technology appears only in that section. -->

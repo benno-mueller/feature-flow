@@ -1,6 +1,6 @@
 {
   "name": "feature-flow",
-  "description": "Feature-Ablauf Spezifikation → Architektur → Plan → Build → unabhängige Prüfung mit Freigaben durch den Nutzer und Overengineering-Bremse. Ergänzt Superpowers.",
+  "description": "Feature workflow Specification → Architecture → Plan → Build → Independent verification, with user approvals, traceable acceptance criteria and an overengineering brake. Extends Superpowers.",
   "license": "MIT",
-  "keywords": ["spezifikation", "akzeptanzkriterien", "pruefung", "superpowers"]
+  "keywords": ["specification", "acceptance-criteria", "verification", "superpowers"]
 }

@@ -1,12 +1,12 @@
 {
   "name": "feature-flow",
-  "description": "Marketplace für das Plugin feature-flow.",
+  "description": "Marketplace for the feature-flow plugin.",
   "owner": { "name": "benno-mueller" },
   "plugins": [
     {
       "name": "feature-flow",
       "source": "./",
-      "description": "Feature-Ablauf mit Freigaben, Nachverfolgbarkeit und unabhängigem Prüfer. Ergänzt Superpowers."
+      "description": "Feature workflow with user approvals, traceable acceptance criteria and an independent verifier. Extends Superpowers."
     }
   ]
 }
